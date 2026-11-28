@@ -1,0 +1,8 @@
+{
+  "name": "kicad-power",
+  "version": "0.1.0",
+  "description": "Power-copper checks for KiCad boards: DC current flow, voltage drop, copper loss and current-density hot spots per net, from the board file",
+  "author": { "name": "hminhphi" },
+  "repository": "https://github.com/hminhphi/kicad-power",
+  "keywords": ["kicad", "pcb", "current", "ir-drop", "copper", "power"]
+}

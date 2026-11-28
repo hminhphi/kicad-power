@@ -1,0 +1,11 @@
+{
+  "name": "kicad-power",
+  "owner": { "name": "hminhphi" },
+  "plugins": [
+    {
+      "name": "kicad-power",
+      "source": "./",
+      "description": "Power-copper checks for KiCad boards: DC current flow, voltage drop, copper loss and current-density hot spots per net"
+    }
+  ]
+}

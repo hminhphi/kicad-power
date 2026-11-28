@@ -1,0 +1,20 @@
+{
+ "note": "SM3 hat: servo 2.5 A each, 6.8 V side 30 A worst case (2 x 15 A fuses), battery side 20 A (11.1 V through a 90 % buck)",
+ "cases": [
+  {"name": "RAIL_IN", "net": "/RAIL_IN", "ref": "J13.2", "terminals": {"F2.1": -15, "F3.1": -15}},
+  {"name": "VSL_F", "net": "/VSL_F", "ref": "F2.2", "terminals": {"R2.1": -15}},
+  {"name": "VSR_F", "net": "/VSR_F", "ref": "F3.2", "terminals": {"R3.1": -15}},
+  {"name": "VSERVO_L", "net": "/VSERVO_L", "ref": "R2.2",
+   "terminals": {"J20.2 J21.2 J22.2 J26.2 J27.2 J28.2": -2.5}},
+  {"name": "VSERVO_R", "net": "/VSERVO_R", "ref": "R3.2",
+   "terminals": {"J23.2 J24.2 J25.2 J29.2 J30.2 J31.2": -2.5}},
+  {"name": "GND", "net": "/GND", "ref": "J10.1", "current": 30,
+   "terminals": {"J20.3 J21.3 J22.3 J23.3 J24.3 J25.3 J26.3 J27.3 J28.3 J29.3 J30.3 J31.3": 2.5,
+                 "J13.1": -30, "J12.1": 20}},
+  {"name": "BAT_RAW", "net": "/BAT_RAW", "ref": "J10.2", "terminals": {"J11.2": -20}},
+  {"name": "BAT_IN", "net": "/BAT_IN", "ref": "J11.1", "current": 20,
+   "terminals": {"Q1.1 Q1.2 Q1.3": -6.6667}},
+  {"name": "VBAT_P", "net": "/VBAT_P", "ref": "Q1.5", "terminals": {"R1.1": -20}},
+  {"name": "VBAT", "net": "/VBAT", "ref": "R1.2", "terminals": {"J12.2": -20}}
+ ]
+}
