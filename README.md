@@ -30,6 +30,27 @@ Claude Code, OpenAI Codex, OpenCode and Google Antigravity. The agent reads `SKI
 3. runs the check;
 4. reads the pictures and reports.
 
+## What it shows
+
+Each net gets a map of current per mm of copper width, F.Cu on the left and B.Cu on the right, both seen from the
+top. On the scale, grey means no current, blue and green are fine, yellow is "watch", red is the limit and magenta is
+above it. These maps are from a 95 x 60 mm two-layer robot controller with 2 oz copper.
+
+![GND current map](docs/map_GND.png)
+
+It finds necks a design review misses. Here, a battery pour narrowed to 1.8 mm between two parts. Widening it to
+4.5 mm brought the peak down from 19.2 to 8.7 A/mm:
+
+![VBAT neck before and after](docs/current_vbat_neck.png)
+
+It also compares two ways of doing the same job. A 30 A input on a 5.08 mm screw terminal crowded the current around
+the terminal's pin. Stacked plated wire pads cut the drop from 15.1 to 8.4 mV and the loss from 0.45 to
+0.25 W, and the copper above 3.7 A/mm from 29.5 to 3.1 mm²:
+
+![RAIL_IN screw terminal vs wire pads](docs/current_rail_in.png)
+
+These are computed values (DC, sheet resistance), not measurements.
+
 ## Requirements
 
 - **KiCad** and its Python, which has `pcbnew`. Tested on KiCad 10.0.8 / Windows; KiCad 8 and 9 have the same API
