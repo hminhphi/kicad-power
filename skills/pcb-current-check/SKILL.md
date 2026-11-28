@@ -1,5 +1,6 @@
 ---
 name: pcb-current-check
+license: MIT
 description: Checks whether the power copper of a KiCad board carries its current - DC current flow per net from the .kicad_pcb (zones, tracks, pads, vias on F.Cu/B.Cu), voltage drop, copper loss, current per mm of width and the hot spots, with a picture per net. Use when asked whether a trace, pour, connector pad or via field can take N amps, after moving power parts or reshaping a pour, before ordering a board that carries high current, or to compare two layouts. Not for signal integrity, AC/switching loss or thermal simulation.
 ---
 

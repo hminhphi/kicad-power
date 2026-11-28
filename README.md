@@ -140,3 +140,7 @@ a 20 A battery side. The file format, how to read the results and the model's li
 
 The results are computed, not measured: DC only, no temperature model. Thresholds are IPC-2221 outer-layer widths
 for a 20 °C rise, read as current per mm of width.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
